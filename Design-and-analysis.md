@@ -1,0 +1,1 @@
+[Report](https://github.com/jjak0b/TrackingMyPantry/files/9919972/Report.App.pdf) (Italian)
